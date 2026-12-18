@@ -32,6 +32,7 @@ var csap__frames_8h =
       [ "CSAP_ATTR_FEATURE_LOCK_KEY", "de/d59/csap__frames_8h.html#ab94c0fc8c2b40fac43bfa24a682755b9ad5420fd190e66deca8de96ccd2595e68", null ],
       [ "CSAP_ATTR_RESERVED_2", "de/d59/csap__frames_8h.html#ab94c0fc8c2b40fac43bfa24a682755b9a302e1d5cc45170f44f40a49a82f45f27", null ],
       [ "CSAP_ATTR_RESERVED_CHANNELS", "de/d59/csap__frames_8h.html#ab94c0fc8c2b40fac43bfa24a682755b9abd9ad86811f1b3bf1db7db2e9e7c14f8", null ],
+      [ "CSAP_ATTR_PROVISIONING_CONFIG", "de/d59/csap__frames_8h.html#ab94c0fc8c2b40fac43bfa24a682755b9a3f3355fb2f0300228d0a9f6f6fa2dc95", null ],
       [ "CSAP_ATTR_APP_MAXT_TRANS_UNIT", "de/d59/csap__frames_8h.html#ab94c0fc8c2b40fac43bfa24a682755b9a139cb3419c6c48ffd9946888d6eaef0a", null ],
       [ "CSAP_ATTR_PDU_BUFF_SIZE", "de/d59/csap__frames_8h.html#ab94c0fc8c2b40fac43bfa24a682755b9a0cf5621a04bba2bade91f98fec570e84", null ],
       [ "CSAP_ATTR_SCRATCHPAD_SEQ", "de/d59/csap__frames_8h.html#ab94c0fc8c2b40fac43bfa24a682755b9af836da1f4d8e5fee2a5493ef67a045a1", null ],
@@ -74,7 +75,8 @@ var csap__frames_8h =
       [ "CSAP_ATTR_RESERVED_CHANNELS_SIZE", "de/d59/csap__frames_8h.html#affa7f91e558c86a776e25a749277ecfba76fde50fc02ffc6cb6bcad177883ba94", null ],
       [ "CSAP_ATTR_RESERVED_1_SIZE", "de/d59/csap__frames_8h.html#affa7f91e558c86a776e25a749277ecfba5fbb0b0cda1085fc06f80b71e7daae59", null ],
       [ "CSAP_ATTR_RESERVED_2_SIZE", "de/d59/csap__frames_8h.html#affa7f91e558c86a776e25a749277ecfba212ff1c537cbd4fed6c7628c769a5c45", null ],
-      [ "CSAP_ATTR_KEY_PAIR_SIZE", "de/d59/csap__frames_8h.html#affa7f91e558c86a776e25a749277ecfba0260eff7ab93d2a8b920d3b51a22b26f", null ]
+      [ "CSAP_ATTR_KEY_PAIR_SIZE", "de/d59/csap__frames_8h.html#affa7f91e558c86a776e25a749277ecfba0260eff7ab93d2a8b920d3b51a22b26f", null ],
+      [ "CSAP_ATTR_PROVISIONING_CONFIG_SIZE", "de/d59/csap__frames_8h.html#affa7f91e558c86a776e25a749277ecfba1feed57b75ac15116e50a30e1f580d89", null ]
     ] ],
     [ "csap_reset_e", "de/d59/csap__frames_8h.html#a6ab11144fff94c40dcaaaaa54df9ea13", [
       [ "CSAP_RESET_OK", "de/d59/csap__frames_8h.html#a6ab11144fff94c40dcaaaaa54df9ea13a49213d40f2a88ef51d834fea385b1c32", null ],

@@ -138,6 +138,8 @@ var annotated_dup =
     [ "pdu_prov_t.__unnamed14__", "d9/d27/provisioning__int_8h.html#dc/d64/unionpdu__prov__t_8____unnamed14____", "d9/d27/provisioning__int_8h_dc/d64/unionpdu__prov__t_8____unnamed14____" ],
     [ "platform_t", "db/d4b/bl__hardware_8h.html#d6/d57/unionplatform__t", null ],
     [ "provisioning_conf_t", "d0/dae/provisioning_8h.html#dd/d04/structprovisioning__conf__t", "d0/dae/provisioning_8h_dd/d04/structprovisioning__conf__t" ],
+    [ "provisioning_config_req", "dd/d1f/provisioning__payload_8h.html#d0/d37/structprovisioning__config__req", "dd/d1f/provisioning__payload_8h_d0/d37/structprovisioning__config__req" ],
+    [ "provisioning_config_resp", "dd/d1f/provisioning__payload_8h.html#d4/d7b/structprovisioning__config__resp", "dd/d1f/provisioning__payload_8h_d4/d7b/structprovisioning__config__resp" ],
     [ "provisioning_data_conf_t", "d9/d27/provisioning__int_8h.html#d4/d78/structprovisioning__data__conf__t", "d9/d27/provisioning__int_8h_d4/d78/structprovisioning__data__conf__t" ],
     [ "provisioning_failsafe_conf_t", "d9/d27/provisioning__int_8h.html#dd/dd7/structprovisioning__failsafe__conf__t", "d9/d27/provisioning__int_8h_dd/dd7/structprovisioning__failsafe__conf__t" ],
     [ "provisioning_joining_conf_t", "d9/d27/provisioning__int_8h.html#de/dac/structprovisioning__joining__conf__t", "d9/d27/provisioning__int_8h_de/dac/structprovisioning__joining__conf__t" ],
